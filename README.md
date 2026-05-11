@@ -16,7 +16,7 @@ The application enables users to efficiently manage daily tasks with dynamic tas
 
 ## Live Preview
 
-**[View Live Demo]()** 
+**[View Live Demo](https://tusharr-mishra.github.io/task-management-todo-app/)** 
 
 ---
 
