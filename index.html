@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced ToDO App</title>
+    <link rel = "stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>
+                <i class="fa-solid fa-list-check"></i> 
+                My ToDo App
+            </h1>
+            <div class="subtitle">
+                <p>Organise your productivity efficiently :)</p>
+            </div>
+        </div>
+        <div class="profile-section">
+            <div class="toggle">
+                <button> <i class="fa-solid fa-moon"></i> </button>
+            </div>
+            <div class="name">
+                <i class="fa-solid fa-user"></i>
+                Tushar Mishra
+            </div>
+            <div class="date">
+                <i class="fa-solid fa-calendar-days"></i>
+                Sunday, 10 May 2026
+            </div>
+        </div>
+        <div class="quote">
+            <p>Small Progress is still a progress.</p>
+        </div>
+        <div class="conditions">
+            <div class="task">
+                <input type="text" placeholder = "Enter your Task"/>
+            </div>
+            <div class="priorities">
+                <select name = "priority">
+                    <option>High Priority</option>
+                    <option>Medium Priority</option>
+                    <option>Low Priority</option>
+                </select>
+            </div>
+            <div class="add-task-button">
+                <button id = "inp">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Task
+                </button>
+            </div>
+        </div>
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder = "Search your Tasks"/>
+        </div>
+        <div class="task-buttons">
+            <button>All</button>
+            <button>Pending</button>
+            <button>Completed</button>
+        </div>
+        <div class="analytics-section">
+            <div class="analytics-card">
+                <h3>Total</h3>
+                <p>10</p>
+            </div>
+            <div class="analytics-card">
+                <h3>Pending</h3>
+                <p>4</p>
+            </div>
+            <div class="analytics-card">
+                <h3>Completed</h3>
+                <p>6</p>
+            </div>
+        </div>
+        <div class="progress-section">
+            <div class="progress-text">
+                Productivity Progress: 60%
+            </div>
+        </div>
+        <div class="tasks-section">
+            <h4>Choose your preferred tasks for the day</h4>
+                  <div class="task-content">
+                    <input type="checkbox"class="task-checkbox">
+                    Prepare Resume for Internship
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Research Aviation AI Careers
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Apply for USRF Fellowship
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Reset Weekly Priorities
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Focus on the In-House Project
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Watch Aviation Documentary
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                    <input type="checkbox"class="task-checkbox">
+                    Meditate for 15 Minutes
+                    <br>
+                    <button><i class="fa-solid fa-pen"></i></button>
+                    <button><i class="fa-solid fa-trash"></i></button>
+                    <br>
+                    <div class="task-priorities">
+                        <p>Kindly mention the task priority of the selected task</p>
+                        <select name = "priority">
+                            <option>High Priority</option>
+                            <option>Medium Priority</option>
+                            <option>Low Priority</option>
+                        </select>
+                    </div>
+                  </div> 
+        </div>
+        <div class="empty-tasks">
+            <h3><i class="fa-solid fa-clipboard-list"></i> No Tasks Exists </h3>
+            <p>Add Tasks and start being productive for the day :))</p>
+        </div>
+        <footer>
+            <div class="task-counter">
+                5 Tasks Remaining. Complete at the earliest!
+            </div>
+            <div class="footer-buttons">
+                <button>Task Completed</button>
+                <button>Task Incompleted</button>
+                <button>Clear Task</button>
+            </div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
